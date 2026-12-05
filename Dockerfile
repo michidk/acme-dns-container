@@ -10,7 +10,7 @@ ARG ACME_DNS_COMMIT=4e5a69e5fb742dde4f755b7f56aee2aea76e19bf
 
 # Upstream release dependency overrides for published security fixes.
 # renovate: datasource=go depName=golang.org/x/crypto
-ARG GO_X_CRYPTO_VERSION=v0.59.0
+ARG GO_X_CRYPTO_VERSION=v0.60.0
 # renovate: datasource=go depName=golang.org/x/net
 ARG GO_X_NET_VERSION=v0.63.0
 # renovate: datasource=go depName=golang.org/x/text
